@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Packaging / build artifacts
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Matplotlib cache
+.matplotlib/
+
+# VS Code / editors
+.vscode/
+.idea/
+
+
+# Anaconda
+anaconda_projects/
+
+# Accidental root-level files
+arrays.py
